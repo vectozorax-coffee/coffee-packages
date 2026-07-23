@@ -1,5 +1,5 @@
 {
-    "hello": {
+    "test": {
         "version": "1.0",
         "description": "Test package"
     }
